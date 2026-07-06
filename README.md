@@ -1,16 +1,25 @@
-## Hi there 👋
+# Howard Burch
 
-<!--
-**howardburch/howardburch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construction Professional | Veteran | Business Owner
 
-Here are some ideas to get you started:
+Transitioning into Enterprise Infrastructure & Cybersecurity through hands-on engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- Enterprise Infrastructure
+- Windows Server
+- Linux
+- Virtualization
+- Active Directory
+- Networking
+- PowerShell
+
+## Featured Projects
+
+- 🌐 HowardBurch.com
+- 🧪 Black Site Labs
+- 📖 Mission Log
+
+## Connect
+
+Website: https://howard-burch.com
