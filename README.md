@@ -16,7 +16,7 @@ Transitioning into Enterprise Infrastructure & Cybersecurity through hands-on en
 
 ## Featured Projects
 
-- 🌐 HowardBurch.com
+- 🌐 howard-burch.com
 - 🧪 Black Site Labs
 - 📖 Mission Log
 
